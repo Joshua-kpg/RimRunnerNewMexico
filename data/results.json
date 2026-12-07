@@ -85,6 +85,21 @@
    "verified": true,
    "winner": "away"
   },
+  "080bfe42-668a-4a82-b077-845d3dab5f80": {
+   "awayMp": "2b5980e8-74b4-4449-bf65-bcc14b5c0783",
+   "awayScore": 60,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "gameId": "nm26-x102",
+   "gameType": "tournament",
+   "homeMp": "1ba6ff63-25e0-4ed5-bd0e-06ea4d192764",
+   "homeScore": 55,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "087e63b1-6eb7-4f60-af03-06c7757d682b": {
    "awayMp": "3e515452-24a3-46fb-b08e-71e172e7bde4",
    "awayScore": 74,
@@ -1849,6 +1864,18 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "9217065e-fb43-4eb7-bd55-852fbdc5c37e": {
+   "awayMp": "5c484fe6-4e4a-41e3-b398-0a7c1e0b055e",
+   "awayScore": 21,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "homeMp": "49440b76-2c8e-48e6-b432-e190b5479ee0",
+   "homeScore": 45,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "9288c974-8371-4288-be33-976360a038d4": {
    "awayMp": "b8961f95-b9fb-4d2d-9fae-0bae5f736d10",
    "awayScore": 72,
@@ -2330,6 +2357,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "ab341ea4-45eb-4daa-a426-f34fb34f9d30": {
+   "awayMp": "0d2de37d-23f7-4a9c-82af-80838ffadc5a",
+   "awayScore": 10,
+   "date": "2026-12-05",
+   "forfeit": false,
+   "homeMp": "49440b76-2c8e-48e6-b432-e190b5479ee0",
+   "homeScore": 46,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "abc93ef1-19c8-4c9f-b880-7fdbe04a7c7b": {
    "awayMp": "3a377b31-6140-426a-8960-fe662c1ef7c6",
    "awayScore": 28,
@@ -2547,11 +2586,11 @@
   },
   "bca1d6e8-e1f9-46bc-9481-0dd194689e9d": {
    "awayMp": "ff7b2f8f-ee36-44dc-96d9-498c41e154fa",
-   "awayScore": 28,
+   "awayScore": 23,
    "date": "2026-12-05",
    "forfeit": false,
    "homeMp": "0ed02c65-e944-456a-8191-b81003568796",
-   "homeScore": 47,
+   "homeScore": 49,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
