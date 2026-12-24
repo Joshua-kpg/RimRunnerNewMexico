@@ -3025,6 +3025,21 @@
    "verified": true,
    "winner": "home"
   },
+  "547bfcba-9aef-4389-bbf8-4469deb59acc": {
+   "awayMp": "d6c8b5dd-c28c-4b90-a979-15844a44f882",
+   "awayScore": 68,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "nm26-x319",
+   "gameType": "non-conference",
+   "homeMp": "7c6bf969-ddc0-478b-b30a-b28516a32af4",
+   "homeScore": 82,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "54b8bba4-b61b-4d17-8803-85df3f626e3c": {
    "awayMp": "7837ce41-9663-4d01-b3f2-9a40b7e44874",
    "awayScore": 64,
